@@ -124,13 +124,13 @@
 
 <div align="center">
 
-<img src="github-stats.svg" width="495" alt="Top Languages"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=strrev-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" height="160" alt="Top Languages"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=strrev-dev&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=strrev-dev&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=0D1117" alt="Contribution Graph"/>
 
 </div>
 
@@ -151,57 +151,22 @@
 <div align="center">
 
 <table border="0" cellspacing="12" cellpadding="16">
-
-<!-- Row 1 — Featured Project -->
 <tr>
-<td align="center" colspan="2" valign="top">
+<td align="center" valign="top">
 
 **🤖 AI DevOps Code Reviewer Hub** &nbsp; *(MCA Capstone — Team Project)*
 
 A full-stack SaaS web app that accepts source & DevOps files and returns a structured AI-generated review — security vulnerabilities, risk score (0–100), production-readiness checklist, code quality grade (A+→F), and best-practice violations. Includes a RAG Chat feature: upload any text file, ask questions, get grounded answers.
 
-`FastAPI` &nbsp; `React 19` &nbsp; `TailwindCSS` &nbsp; `Amazon Bedrock (Nova Lite)` &nbsp; `MongoDB` &nbsp; `AWS EC2` &nbsp; `Nginx` &nbsp; `JWT` &nbsp; `Python 3.11`
+`FastAPI` &nbsp; `React 19` &nbsp; `TailwindCSS` &nbsp; `Amazon Bedrock` &nbsp; `MongoDB` &nbsp; `AWS EC2` &nbsp; `Nginx` &nbsp; `JWT` &nbsp; `Python 3.11`
 
-**My role:** Backend — FastAPI server, JWT/bcrypt auth, rate limiting, Amazon Bedrock prompt engineering, MongoDB async data layer, RAG chunking & retrieval pipeline, AWS EC2 + PM2 + Nginx production deployment
+**My role:** Backend — FastAPI server, JWT/bcrypt auth, rate limiting, Bedrock prompt engineering, MongoDB async layer, RAG pipeline, AWS EC2 + PM2 + Nginx deployment
 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square) &nbsp; ![Tests](https://img.shields.io/badge/Tests-63%20Passing-58a6ff?style=flat-square) &nbsp; ![Stack](https://img.shields.io/badge/Stack-Full%20Stack%20%2B%20AI-blueviolet?style=flat-square)
 
 <a href="https://github.com/strrev-dev/Code-Reviewer">📂 View Code & Report</a>
 
 </td>
-</tr>
-
-<!-- Row 2 — Smaller projects -->
-<tr>
-
-<td align="center" width="50%" valign="top">
-
-**🎵 Spotify CSS Clone**
-
-Pixel-perfect Spotify UI — pure HTML & CSS
-
-`HTML5` &nbsp; `CSS3` &nbsp; `Flexbox`
-
-![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square)
-
-<a href="https://strrev-dev.github.io/spotify-css-clone/">🌐 Live Demo</a> &nbsp;|&nbsp; <a href="https://github.com/strrev-dev/spotify-css-clone">📂 Code</a>
-
-</td>
-
-<td align="center" width="50%" valign="top">
-
-**🎮 Simon Game** *(coming soon)*
-
-Classic memory game — Next.js edition
-
-`Next.js` &nbsp; `React` &nbsp; `CSS Modules`
-
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
-
-🌐 Live Demo — *dropping soon* &nbsp;|&nbsp; <a href="https://github.com/strrev-dev/simon-game">📂 Code</a>
-
-</td>
-
 </tr>
 </table>
 
