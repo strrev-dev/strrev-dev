@@ -150,54 +150,58 @@
 
 <div align="center">
 
-<table border="0" cellspacing="10" cellpadding="16">
+<table border="0" cellspacing="12" cellpadding="16">
+
+<!-- Row 1 — Featured Project -->
 <tr>
-<td align="center" width="50%">
+<td align="center" colspan="2" valign="top">
 
-**🎵 Spotify Clone**
+**🤖 AI DevOps Code Reviewer Hub** &nbsp; *(MCA Capstone — Team Project)*
 
-A full-featured music streaming app
+A full-stack SaaS web app that accepts source & DevOps files and returns a structured AI-generated review — security vulnerabilities, risk score (0–100), production-readiness checklist, code quality grade (A+→F), and best-practice violations. Includes a RAG Chat feature: upload any text file, ask questions, get grounded answers.
 
-`MongoDB` `Express` `React` `Node.js`
+`FastAPI` &nbsp; `React 19` &nbsp; `TailwindCSS` &nbsp; `Amazon Bedrock (Nova Lite)` &nbsp; `MongoDB` &nbsp; `AWS EC2` &nbsp; `Nginx` &nbsp; `JWT` &nbsp; `Python 3.11`
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
+**My role:** Backend — FastAPI server, JWT/bcrypt auth, rate limiting, Amazon Bedrock prompt engineering, MongoDB async data layer, RAG chunking & retrieval pipeline, AWS EC2 + PM2 + Nginx production deployment
 
-</td>
-<td align="center" width="50%">
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square) &nbsp; ![Tests](https://img.shields.io/badge/Tests-63%20Passing-58a6ff?style=flat-square) &nbsp; ![Stack](https://img.shields.io/badge/Stack-Full%20Stack%20%2B%20AI-blueviolet?style=flat-square)
 
-**🛠️ Mini Project Collection**
-
-Diverse problem-solving showcases
-
-`MERN Stack` `REST APIs` `Clean Code`
-
-![Status](https://img.shields.io/badge/Status-Active-58a6ff?style=flat-square)
+<a href="https://github.com/strrev-dev/Code-Reviewer">📂 View Code & Report</a>
 
 </td>
 </tr>
+
+<!-- Row 2 — Smaller projects -->
 <tr>
-<td align="center" width="50%">
 
-**💼 Portfolio Website**
+<td align="center" width="50%" valign="top">
 
-Personal dev portfolio
+**🎵 Spotify CSS Clone**
 
-`Next.js` `Tailwind CSS` `Framer Motion`
+Pixel-perfect Spotify UI — pure HTML & CSS
 
-![Status](https://img.shields.io/badge/Status-Planning-8b949e?style=flat-square)
+`HTML5` &nbsp; `CSS3` &nbsp; `Flexbox`
 
-</td>
-<td align="center" width="50%">
+![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square)
 
-**📚 DSA Solutions**
-
-Structured LeetCode & DSA notes
-
-`Java` `Python` `Problem Solving`
-
-![Status](https://img.shields.io/badge/Status-Active-58a6ff?style=flat-square)
+<a href="https://strrev-dev.github.io/spotify-css-clone/">🌐 Live Demo</a> &nbsp;|&nbsp; <a href="https://github.com/strrev-dev/spotify-css-clone">📂 Code</a>
 
 </td>
+
+<td align="center" width="50%" valign="top">
+
+**🎮 Simon Game** *(coming soon)*
+
+Classic memory game — Next.js edition
+
+`Next.js` &nbsp; `React` &nbsp; `CSS Modules`
+
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
+
+🌐 Live Demo — *dropping soon* &nbsp;|&nbsp; <a href="https://github.com/strrev-dev/simon-game">📂 Code</a>
+
+</td>
+
 </tr>
 </table>
 
