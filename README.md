@@ -124,7 +124,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=strrev-dev&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8&cache_seconds=86400" height="200" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=strrev-dev&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=strrev-dev&theme=tokyonight&hide_border=true" height="180" alt="Most Used"/>
 
 </div>
 
